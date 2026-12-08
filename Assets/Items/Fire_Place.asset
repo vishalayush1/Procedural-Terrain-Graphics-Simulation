@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 07985d1603e37f84ead6ffd9f58bfad9, type: 3}
+  m_Name: Fire_Place
+  m_EditorClassIdentifier: 
+  gameObjectPrefab: {fileID: 5996032926338727021, guid: bab98bb1133655b4fb70e1dfc44d3fb2, type: 3}
+  itemType: 1
+  isCanDroppable: 0
+  isSpawnableInWorld: 1
+  image: {fileID: 21300000, guid: a2bf6a366d548bf43adc04f1cf158d93, type: 3}
+  isStackable: 0
+  maxStackSize: 1
+  isCraftable: 0
+  craftingRequirements:
+  - requiredItem: {fileID: 11400000, guid: 59440e66edb23d546b3fa9646b08b057, type: 2}
+    requiredAmount: 10
+  - requiredItem: {fileID: 11400000, guid: 6fcd929b2ab0135429c401e963f8a300, type: 2}
+    requiredAmount: 1
